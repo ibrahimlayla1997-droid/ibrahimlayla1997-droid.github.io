@@ -1,111 +1,193 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="إبراهيم ليلى - تصميم وديكور داخلي وتنفيذ الأسقف العازلة للصوت والتصوير والمونتاج وصناعة الفيديو.">
+<meta name="description" content="إبراهيم ليلى - مصور وصانع محتوى ومونتير فيديوهات سيارات وإعلانات وفعاليات.">
 <title>إبراهيم ليلى | Ibrahim Layla</title>
 
 <style>
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
- margin:0;
- font-family:Arial,sans-serif;
- background:#101827;
- color:#f5f7fb;
- line-height:1.9;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
-.container{width:90%;max-width:1050px;margin:auto}
-header{
- padding:22px 0;
- border-bottom:1px solid #29364b;
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0b1220;
+  color: #f5f7fb;
+  line-height: 1.9;
 }
-nav{
- display:flex;
- justify-content:space-between;
- align-items:center;
- flex-wrap:wrap;
- gap:12px;
+
+.container {
+  width: 90%;
+  max-width: 1050px;
+  margin: auto;
 }
-.logo{font-size:22px;font-weight:bold;color:#7dd3fc}
-nav a{
- color:#dce7f5;
- text-decoration:none;
- margin:5px 8px;
- font-size:14px;
+
+header {
+  padding: 22px 0;
+  border-bottom: 1px solid #263449;
 }
-.hero{text-align:center;padding:65px 10px 55px}
-.profile{
- width:190px;height:190px;
- object-fit:cover;
- border-radius:50%;
- border:5px solid #7dd3fc;
- box-shadow:0 0 35px #38bdf855;
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
 }
-h1{font-size:35px;color:#7dd3fc;margin:20px 0 0}
-h2{font-size:25px;margin:5px 0 15px}
-.hero p{font-size:18px;color:#cbd5e1}
-.line{
- width:100px;height:4px;
- background:#7dd3fc;
- margin:20px auto;
- border-radius:5px;
+
+.logo {
+  color: #55d5ff;
+  font-size: 23px;
+  font-weight: bold;
 }
-.section{padding:45px 0}
-.section-title{
- color:#7dd3fc;
- text-align:center;
- margin-bottom:30px;
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 8px;
 }
-.cards{
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
- gap:18px;
+
+nav a:hover { color: #55d5ff; }
+
+.hero {
+  text-align: center;
+  padding: 65px 0 75px;
 }
-.card{
- background:#1b2638;
- border:1px solid #334155;
- border-radius:15px;
- padding:24px;
- transition:.3s;
+
+.profile {
+  width: 190px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #55d5ff;
+  box-shadow: 0 0 30px #55d5ff44;
+  margin-bottom: 25px;
 }
-.card:hover{transform:translateY(-5px);border-color:#7dd3fc}
-.card h3{color:#7dd3fc;margin-top:0}
-.card p{color:#cbd5e1}
-.about{
- background:#172235;
- border-radius:16px;
- padding:25px;
- text-align:center;
+
+h1 {
+  font-size: 42px;
+  color: #55d5ff;
 }
-.socials{
- display:flex;
- justify-content:center;
- flex-wrap:wrap;
- gap:14px;
+
+.hero h2 {
+  font-size: 27px;
+  margin: 8px 0 15px;
 }
-.socials a{
- text-decoration:none;
- color:white;
- background:#24354c;
- border:1px solid #40536b;
- padding:12px 22px;
- border-radius:10px;
+
+.hero p {
+  color: #c4ccda;
+  font-size: 18px;
 }
-.socials a:hover{background:#087bb5}
-footer{
- text-align:center;
- padding:30px 10px;
- color:#94a3b8;
- border-top:1px solid #29364b;
+
+.line {
+  width: 90px;
+  height: 4px;
+  background: #55d5ff;
+  margin: 20px auto;
+  border-radius: 10px;
 }
-a{transition:.2s}
-@media(max-width:600px){
- .hero{padding-top:40px}
- h1{font-size:29px}
- .profile{width:155px;height:155px}
- nav{justify-content:center}
+
+.button {
+  display: inline-block;
+  background: #55d5ff;
+  color: #07111f;
+  padding: 12px 25px;
+  border-radius: 9px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 25px;
+}
+
+section {
+  padding: 55px 0;
+  border-top: 1px solid #263449;
+}
+
+.section-title {
+  color: #55d5ff;
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+.about {
+  text-align: center;
+  color: #d0d6e0;
+  font-size: 19px;
+  max-width: 750px;
+  margin: auto;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #151f30;
+  border: 1px solid #293b53;
+  border-radius: 15px;
+  padding: 25px;
+  text-align: center;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #55d5ff;
+}
+
+.card .emoji {
+  font-size: 38px;
+}
+
+.card h3 {
+  color: #55d5ff;
+  margin: 12px 0;
+}
+
+.card p { color: #c4ccda; }
+
+.socials {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.socials a {
+  color: white;
+  background: #17263a;
+  border: 1px solid #55d5ff;
+  padding: 12px 22px;
+  border-radius: 10px;
+  text-decoration: none;
+}
+
+.socials a:hover {
+  background: #55d5ff;
+  color: #07111f;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 0;
+  color: #929eaf;
+  border-top: 1px solid #263449;
+}
+
+@media(max-width:600px) {
+  h1 { font-size: 33px; }
+  .hero { padding: 45px 0; }
+  nav { justify-content: center; }
 }
 </style>
 </head>
@@ -115,7 +197,7 @@ a{transition:.2s}
 <header>
 <div class="container">
 <nav>
-<div class="logo">IBRAHIM LAYLA</div>
+<div class="logo">إبراهيم ليلى</div>
 <div>
 <a href="#about">من أنا</a>
 <a href="#work">أعمالي</a>
@@ -125,111 +207,100 @@ a{transition:.2s}
 </div>
 </header>
 
-<main class="container">
+<main>
 
-<section class="hero">
+<div class="container">
+<div class="hero">
+
 <img class="profile"
 src="A29BB1F8-5388-4470-9848-29517FA1A079.png"
 alt="إبراهيم ليلى">
 
 <h1>إبراهيم ليلى</h1>
 <div class="line"></div>
+
 <h2>Ibrahim Layla</h2>
 
-<p>
-مرحباً بكم في موقعي الشخصي.
-<br>
-مساحة أشارككم فيها خبرتي وأعمالي وشغفي بالإبداع والتصميم.
-</p>
+<p>تصوير سيارات | مونتاج فيديو | صناعة محتوى</p>
+<p>أحوّل اللحظات الجميلة إلى فيديوهات تستحق المشاهدة.</p>
 
-<p dir="ltr">
-Welcome to my personal website.
-<br>
-Design • Interior • Photography • Video
-</p>
-</section>
+<a class="button" href="#work">اكتشف أعمالي</a>
 
-<section id="about" class="section">
-<h2 class="section-title">من أنا</h2>
-<div class="about">
-<p>
-أعمل في مجال الديكور الداخلي والتصميم،
-وتنفيذ والإشراف على مشاريع الأسقف المستعارة
-والأنظمة العازلة للصوت.
-</p>
-<p>
-أشارك في تنفيذ الأعمال بنفسي، بالإضافة إلى
-الإشراف على مراحل التنفيذ، في مشاريع متنوعة
-تشمل الفنادق والقصور والمسارح والمتاحف
-والمباني والمواقع الخاصة والمهمة.
+</div>
+</div>
+
+<section id="about">
+<div class="container">
+<h2 class="section-title">من أنا؟</h2>
+
+<p class="about">
+مرحباً، أنا إبراهيم ليلى.
+أهتم بتصوير السيارات وصناعة المحتوى المرئي
+ومونتاج الفيديوهات، وأعمل أيضاً في تصوير الإعلانات
+وتغطية تجمعات السيارات والفعاليات والإيفنتات.
+أحب الإبداع والتفاصيل وأسعى دائماً لتقديم أعمال
+بجودة واحترافية.
 </p>
 </div>
 </section>
 
-<section id="work" class="section">
+<section id="work">
+<div class="container">
 <h2 class="section-title">مجالات عملي</h2>
+
 <div class="cards">
 
 <div class="card">
-<h3>التصميم والديكور الداخلي</h3>
-<p>
-تصميم وتنفيذ أعمال الديكور الداخلي
-والتشطيبات والديكورات المعمارية.
-</p>
+<div class="emoji">🚘</div>
+<h3>تصوير السيارات</h3>
+<p>تصوير السيارات وإبراز جمالها وتفاصيلها بلقطات مميزة.</p>
 </div>
 
 <div class="card">
-<h3>الأسقف والعزل الصوتي</h3>
-<p>
-تنفيذ الأسقف المستعارة والأنظمة
-العازلة للصوت والديكورات الخاصة.
-</p>
+<div class="emoji">🎬</div>
+<h3>مونتاج الفيديو</h3>
+<p>مونتاج وإخراج فيديوهات إبداعية بأسلوب احترافي.</p>
 </div>
 
 <div class="card">
-<h3>الإشراف والتنفيذ</h3>
-<p>
-تنفيذ الأعمال والإشراف على مراحل
-المشاريع ومتابعة جودة التنفيذ.
-</p>
+<div class="emoji">📸</div>
+<h3>الإعلانات</h3>
+<p>تصوير وإنتاج محتوى مرئي للإعلانات والترويج.</p>
 </div>
 
 <div class="card">
-<h3>التصوير والمونتاج</h3>
-<p>
-تصوير السيارات وصناعة الفيديوهات
-ومونتاج المقاطع الإبداعية.
-</p>
+<div class="emoji">🏎️</div>
+<h3>التجمعات والإيفنتات</h3>
+<p>تغطية تجمعات السيارات والفعاليات وتوثيق أجمل اللحظات.</p>
 </div>
 
-<div class="card">
-<h3>الإعلانات والفعاليات</h3>
-<p>
-تصوير الإعلانات وتجمعات السيارات
-والفعاليات والمناسبات المختلفة.
-</p>
 </div>
-
 </div>
 </section>
 
-<section id="social" class="section">
-<h2 class="section-title">تابعوني على مواقع التواصل</h2>
+<section id="social">
+<div class="container">
+<h2 class="section-title">تابعوني على السوشيال ميديا</h2>
+
 <div class="socials">
-<a href="https://www.tiktok.com/@sweden.cls63s" target="_blank">TikTok</a>
 
-<a href="https://www.instagram.com/ibrahim_w218" target="_blank">Instagram</a>
+<a href="https://www.instagram.com/ibrahim_w218/"
+target="_blank">Instagram</a>
 
-<a href="https://www.facebook.com/share/1GTFtF9gJ1/?mibextid=wwXIfr" target="_blank">Facebook</a>
+<a href="https://www.tiktok.com/@sweden.cls63s"
+target="_blank">TikTok</a>
+
+<a href="https://www.facebook.com/share/1GTFtF9gJ1/?mibextid=wwXIfr"
+target="_blank">Facebook</a>
+
+</div>
 </div>
 </section>
 
 </main>
 
 <footer>
-© 2026 Ibrahim Layla
-<br>
-جميع الحقوق محفوظة
+<p>© 2026 Ibrahim Layla | جميع الحقوق محفوظة</p>
 </footer>
 
 </body>
